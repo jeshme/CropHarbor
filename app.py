@@ -34,7 +34,7 @@ area_slope = st.sidebar.number_input("Enter area slope:")
 soil_type_mapping = {'sandy soil': 0, 'loamy soil': 1, 'clay soil': 2, 'loamy Soil': 3, 'clay Soil': 4}
 soil_type = st.sidebar.selectbox("Select soil type:", list(soil_type_mapping.keys()))
 soil_type_encoded = soil_type_mapping[soil_type]
-drainage = st.sidebar.selectbox("Select drainage encoded:", ['Yes', 'No'])
+drainage = st.sidebar.selectbox("Select drainage:", ['Yes', 'No'])
 drainage_mapping = {'Yes': 1, 'No': 0}
 drainage_encoded = drainage_mapping[drainage]
 
@@ -136,3 +136,4 @@ with description1:
             st.markdown(html_code, unsafe_allow_html=True)
 
             st.sidebar.empty()
+
